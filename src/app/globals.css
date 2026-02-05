@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-golden: #F5B731;
+  --color-golden-dark: #E5A520;
+  --color-pink: #E8729A;
+  --color-pink-hot: #E5197E;
+  --color-blue-sky: #5BC4F1;
+  --color-blue-light: #C8E8F5;
+  --color-coral: #EF6F6C;
+  --color-salmon: #F09A7E;
+  --color-orange: #F5B55A;
+  --color-lavender: #C9A4D4;
+  --color-lavender-light: #D4B8DE;
+  --color-mint: #A8D8C8;
+  --color-teal: #A8DDD8;
+  --color-lime: #D8DC8A;
+  --color-charcoal: #2D2D2D;
+  --color-warm-white: #FFF9F0;
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-fredoka);
+  --font-handwritten: var(--font-caveat);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #FFF9F0;
+  color: #2D2D2D;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: #F5B731;
+  color: #2D2D2D;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF9F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F5B731;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E5A520;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 2px #2D2D2D;
+  color: transparent;
+}
+
+.clip-wave {
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 75% 100%, 50% 85%, 25% 100%, 0 85%);
+}
+
+.paint-drip {
+  clip-path: polygon(0 0, 100% 0, 100% 75%, 95% 80%, 90% 95%, 85% 80%, 75% 85%, 70% 100%, 65% 85%, 55% 80%, 50% 90%, 45% 80%, 35% 85%, 30% 100%, 25% 85%, 15% 80%, 10% 95%, 5% 80%, 0 75%);
 }
